@@ -1,10 +1,18 @@
 # Blender Multiview Mesh Fit
 
-A Blender tool for fitting a mesh to annotated orthographic views and testing the frozen result from a held-out camera.
+An LLM-guided Blender workflow for fitting a mesh to annotated orthographic views and testing it from a held-out camera.
 
 输入一个 Blender 网格、固定相机和参考图上量得的二维点或轮廓。工具把像素偏差换成一次平滑的三维顶点位移，保存更新前后的两个可编辑模型，再从独立视图测量改善和退化。
 
 **定位点按语义命名。** 例如，两个角色都可以用 `nose.tip` 表示鼻尖，一个瓶子则可以使用 `rim.near` 表示瓶口近侧。每个模型通过配置把点名映射到自己的顶点。更换模型、拓扑、相机名和图片分辨率时，求解代码可以保持原样。[人头定位点模板](profiles/head.json) · [瓶形示例](examples/vessel/make_demo.py) · [跨拓扑测试](tests/check_portability.py)
+
+## 大语言模型怎样参与拟合
+
+有本地文件与 Blender 执行权限的模型可以读取获准使用的拟合图，确定哪些地标可以跨视图对应；也可以直接使用现有数字标注。工具随后把初模在各视图的**有向像素残差**交给模型。模型写下该动哪里、哪里应保持、影响半径和单步上限。Blender 读取这份 JSON 完成顶点更新，将决策与候选一起冻结，再用留出视图检验。
+
+瓶形示例里，模型根据两视图中“瓶肩明显偏移、瓶底已对齐”的测量，决定缩小形变影响范围。留出轮廓平均误差从默认求解的 2.62 降至 1.61 px，定位点平均误差则从 0.93 增至 1.28 px。下面的示例命令可直接重放默认求解；要让代理作出新决策或重放已记录的决策，请使用引导流程。
+
+[给模型的任务提示与可执行步骤](docs/agent-workflow.md) · [模型读取的简报](examples/vessel/fit-brief.json) · [实际用于修形的模型决策](examples/vessel/agent-decision.json)
 
 ## 跑通一个完整示例
 

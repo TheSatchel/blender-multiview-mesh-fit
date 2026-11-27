@@ -1,0 +1,6 @@
+{
+  "observations": "All three landmarks are visible in both fit views. The shoulder needs (+13.60, -5.54) px in elevation and (-5.42, -5.63) px across. The rim needs smaller corrections. Both base residuals are below 0.01 px. Elevation right-wall error is 6.53 px, versus 0.75 px on the left.",
+  "decision": "Keep both views, all landmarks, both wall arcs and the original 2 px rejection threshold. Keep the base point as an anchor. Use a 0.12-diagonal influence radius to localize the shoulder correction and a 0.02-diagonal cap (about 10 image pixels here) so one update only partially closes the largest residual. Retain the default gain and ridge.",
+  "unknowns": "The fit views give no direct observation of the hidden wall. These settings are a one-step hypothesis; improvement from a held-out camera must be measured.",
+  "settings": {"radius_fraction": 0.12, "max_step_fraction": 0.02}
+}

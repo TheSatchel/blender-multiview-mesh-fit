@@ -1,0 +1,139 @@
+{
+  "mesh": "Vessel",
+  "vertex_count": 672,
+  "fit_views": {
+    "elevation": {
+      "camera": "Elevation",
+      "bbox_diagonal_in_horizontal_pixel_units": 502.3152606924163,
+      "landmarks": {
+        "rim.near": {
+          "predicted": [
+            328.38704867931875,
+            42.65249966436903
+          ],
+          "target": [
+            332.8228,
+            40.1669
+          ],
+          "delta": [
+            4.43575132068122,
+            -2.4855996643690332
+          ],
+          "error_px": 5.084692269000813,
+          "visible": true
+        },
+        "shoulder.outer": {
+          "predicted": [
+            391.3541749194066,
+            127.54439863344699
+          ],
+          "target": [
+            404.9528,
+            122.0027
+          ],
+          "delta": [
+            13.598625080593422,
+            -5.541698633446984
+          ],
+          "error_px": 14.68444850263341,
+          "visible": true
+        },
+        "base.near": {
+          "predicted": [
+            355.0526989554348,
+            392.36221676171476
+          ],
+          "target": [
+            355.053,
+            392.3621
+          ],
+          "delta": [
+            0.0003010445652193994,
+            -0.00011676171476437958
+          ],
+          "error_px": 0.0003228949183292539,
+          "visible": true
+        }
+      },
+      "contours": {
+        "wall.left": {
+          "model_to_target_px": 0.7455567198067932,
+          "target_to_model_px": 0.7496087124059985,
+          "error_px": 0.7475827161063958
+        },
+        "wall.right": {
+          "model_to_target_px": 6.584184827428647,
+          "target_to_model_px": 6.47732672279734,
+          "error_px": 6.530755775112993
+        }
+      }
+    },
+    "cross": {
+      "camera": "Across",
+      "bbox_diagonal_in_horizontal_pixel_units": 502.315204308596,
+      "landmarks": {
+        "rim.near": {
+          "predicted": [
+            246.11385731557408,
+            41.10905804475095
+          ],
+          "target": [
+            243.4989,
+            38.5373
+          ],
+          "delta": [
+            -2.614957315574088,
+            -2.5717580447509505
+          ],
+          "error_px": 3.667688809456941,
+          "visible": true
+        },
+        "shoulder.outer": {
+          "predicted": [
+            268.91090223797113,
+            128.96415899705272
+          ],
+          "target": [
+            263.4905,
+            123.3337
+          ],
+          "delta": [
+            -5.420402237971132,
+            -5.6304589970527275
+          ],
+          "error_px": 7.815550456550995,
+          "visible": true
+        },
+        "base.near": {
+          "predicted": [
+            227.90312052719378,
+            390.8516303521219
+          ],
+          "target": [
+            227.903,
+            390.8515
+          ],
+          "delta": [
+            -0.00012052719378630172,
+            -0.0001303521219142567
+          ],
+          "error_px": 0.00017753444772649046,
+          "visible": true
+        }
+      },
+      "contours": {
+        "wall.left": {
+          "model_to_target_px": 2.919897159643117,
+          "target_to_model_px": 2.893467440698138,
+          "error_px": 2.906682300170628
+        },
+        "wall.right": {
+          "model_to_target_px": 2.247207863578878,
+          "target_to_model_px": 2.253746428592584,
+          "error_px": 2.250477146085731
+        }
+      }
+    }
+  },
+  "holdout_max_regression_px": 2.0
+}

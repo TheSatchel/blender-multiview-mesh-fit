@@ -1,0 +1,49 @@
+{
+  "bindings": {
+    "nose.tip": {
+      "group": "nose.tip"
+    },
+    "chin.bottom": {
+      "group": "chin.bottom"
+    },
+    "lip.seam.center": {
+      "group": "lip.seam.center"
+    },
+    "eye.inner.L": {
+      "group": "eye.inner.L"
+    },
+    "eye.inner.R": {
+      "group": "eye.inner.R"
+    },
+    "eye.outer.L": {
+      "group": "eye.outer.L"
+    },
+    "eye.outer.R": {
+      "group": "eye.outer.R"
+    },
+    "lid.upper.mid.L": {
+      "group": "lid.upper.mid.L"
+    },
+    "lid.upper.mid.R": {
+      "group": "lid.upper.mid.R"
+    },
+    "lid.lower.mid.L": {
+      "group": "lid.lower.mid.L"
+    },
+    "lid.lower.mid.R": {
+      "group": "lid.lower.mid.R"
+    },
+    "ear.lobe.L": {
+      "group": "ear.lobe.L"
+    },
+    "ear.lobe.R": {
+      "group": "ear.lobe.R"
+    },
+    "lip.corner.L": {
+      "group": "lip.corner.L"
+    },
+    "lip.corner.R": {
+      "group": "lip.corner.R"
+    }
+  }
+}
